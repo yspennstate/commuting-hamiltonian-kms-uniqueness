@@ -1,0 +1,21 @@
+% written by make_figures2.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+\draw (-1.00,-0.62) rectangle (1.00,0.62);
+\node[above] at (0.55,0.60) {$\Lambda_m$};
+\draw (-2.30,-1.43) rectangle (2.30,1.43);
+\node[above] at (1.85,1.41) {$\Lambda_{m+1}$};
+\draw (-3.90,-2.42) rectangle (3.90,2.42);
+\node[above] at (3.45,2.40) {$\Lambda_{n-1}$};
+\draw (-5.20,-3.22) rectangle (5.20,3.22);
+\node[above] at (4.75,3.20) {$\Lambda_n$};
+\node at (0,0) {$X$};
+\node at (6.3,0.0) {$Y$};
+\draw[->,thick,blue!70] (-5.05,-0.2)--(-4.05,-0.2) node[midway,below] {$t_{n-1}$};
+\node at (-3.1,-0.2) {$\cdots$};
+\draw[->,thick,blue!70] (-2.15,-0.2)--(-1.15,-0.2) node[midway,below] {$t_{m+1}$};
+\end{tikzpicture}
+\caption{The decay estimate \eqref{eq:decay}. Conditioning on $Y$, which acts outside $\Lambda_n$, changes the sector probabilities of $\Lambda_n$. The difference passes through the $n-m-1$ matrices $t_{n-1},\dots,t_{m+1}$ before it reaches $X$ in $\Lambda_m$, and each of them multiplies its norm by at most $1-\delta$.}
+\label{fig:decay}
+\end{figure}

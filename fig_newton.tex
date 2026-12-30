@@ -1,0 +1,19 @@
+% written by make_figures2.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.7]
+\draw[gray!30] (-1,-1) grid (13,5);
+\draw[thick,fill=green!20] (0,0)--(1,0)--(0,1)--cycle;
+\draw[thick,fill=blue!15] (3,0)--(5,0)--(6,2)--(4,3)--cycle;
+\draw[thick] (8,0)--(11,0)--(12,2)--(11,3)--(9,4)--(8,1)--cycle;
+\draw[blue!70,thick,fill=blue!15] (9,0)--(11,0)--(12,2)--(10,3)--cycle;
+\draw[thick,dashed] (7.6,-0.4) rectangle (12.4,4.4);
+\fill (1,0) circle (3pt);
+\node[above right] at (1.05,0.05) {$z$};
+\node[below] at (0.5,-1.05) {$\mathrm{Newt}(\vartheta)$};
+\node[below] at (4.5,-1.05) {$\mathrm{Newt}(n_j)$};
+\node[below] at (10,-1.05) {$\mathrm{Newt}(\vartheta n_j)$};
+\end{tikzpicture}
+\caption{The proof of Lemma~\ref{lem:local}. The polytope of a product is the sum of the polytopes, so for a point $z$ of $\mathrm{Newt}(\vartheta)$ the translate $z+\mathrm{Newt}(n_j)$ (shaded on the right) lies in $\mathrm{Newt}(\vartheta n_j)$, and that one lies in a fixed neighbourhood of $Q$ (dashed).}
+\label{fig:newton}
+\end{figure}

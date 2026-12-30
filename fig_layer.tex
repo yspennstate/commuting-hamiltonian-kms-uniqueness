@@ -1,0 +1,53 @@
+% written by make_figures.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.8]
+\draw[gray!55] (-1,-1) grid (6,5);
+\fill[red!25] (-1,-1) rectangle (0,0);
+\fill[red!25] (-1,0) rectangle (0,1);
+\fill[red!25] (-1,1) rectangle (0,2);
+\fill[red!25] (-1,2) rectangle (0,3);
+\fill[red!25] (-1,3) rectangle (0,4);
+\fill[red!25] (-1,4) rectangle (0,5);
+\fill[red!25] (0,-1) rectangle (1,0);
+\fill[blue!25] (0,0) rectangle (1,1);
+\fill[blue!25] (0,1) rectangle (1,2);
+\fill[blue!25] (0,2) rectangle (1,3);
+\fill[blue!25] (0,3) rectangle (1,4);
+\fill[red!25] (0,4) rectangle (1,5);
+\fill[red!25] (1,-1) rectangle (2,0);
+\fill[blue!25] (1,0) rectangle (2,1);
+\fill[blue!25] (1,1) rectangle (2,2);
+\fill[blue!25] (1,2) rectangle (2,3);
+\fill[blue!25] (1,3) rectangle (2,4);
+\fill[red!25] (1,4) rectangle (2,5);
+\fill[red!25] (2,-1) rectangle (3,0);
+\fill[blue!25] (2,0) rectangle (3,1);
+\fill[blue!25] (2,1) rectangle (3,2);
+\fill[blue!25] (2,2) rectangle (3,3);
+\fill[blue!25] (2,3) rectangle (3,4);
+\fill[red!25] (2,4) rectangle (3,5);
+\fill[red!25] (3,-1) rectangle (4,0);
+\fill[blue!25] (3,0) rectangle (4,1);
+\fill[blue!25] (3,1) rectangle (4,2);
+\fill[blue!25] (3,2) rectangle (4,3);
+\fill[blue!25] (3,3) rectangle (4,4);
+\fill[red!25] (3,4) rectangle (4,5);
+\fill[red!25] (4,-1) rectangle (5,0);
+\fill[blue!25] (4,0) rectangle (5,1);
+\fill[blue!25] (4,1) rectangle (5,2);
+\fill[blue!25] (4,2) rectangle (5,3);
+\fill[blue!25] (4,3) rectangle (5,4);
+\fill[red!25] (4,4) rectangle (5,5);
+\fill[red!25] (5,-1) rectangle (6,0);
+\fill[red!25] (5,0) rectangle (6,1);
+\fill[red!25] (5,1) rectangle (6,2);
+\fill[red!25] (5,2) rectangle (6,3);
+\fill[red!25] (5,3) rectangle (6,4);
+\fill[red!25] (5,4) rectangle (6,5);
+\draw[gray!55] (-1,-1) grid (6,5);
+\draw[very thick] (0,0) rectangle (5,4);
+\end{tikzpicture}
+\caption{A layer of cubes of the X-cube model seen from above. The thick rectangle is the trace of $\Lambda$. The product of all cube operators of the layer is $1$, so the product $V$ of the cubes inside $\Lambda$ (blue) equals the product of the restrictions of the cubes which cross the boundary (red), for a layer well inside $\Lambda$ in the third direction. Hence $V\in G_\Lambda$ although no single inside cube is, and the $V$ of different layers are independent.}
+\label{fig:layer}
+\end{figure}

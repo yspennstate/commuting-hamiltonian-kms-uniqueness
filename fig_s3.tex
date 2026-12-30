@@ -1,0 +1,11 @@
+% written by make_figures2.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.8\textwidth,height=0.42\textwidth,ybar,bar width=14pt,ymin=0,ymax=0.29,xmin=0.4,xmax=8.6,xtick={1,...,8},xticklabels={{$e,1$},{$e,\mathrm{sgn}$},{$e,2$},{$(12),+$},{$(12),-$},{$(123),1$},{$(123),\omega$},{$(123),\bar\omega$}},x tick label style={font=\footnotesize},ylabel={$d_s^2/36$},xlabel={sector $s$}]
+\addplot[fill=blue!45,draw=blue!70!black] coordinates {(1,0.027778) (2,0.027778) (3,0.111111) (4,0.250000) (5,0.250000) (6,0.111111) (7,0.111111) (8,0.111111)};
+\end{axis}
+\end{tikzpicture}
+\caption{The quantum double of $S_3$: the average $d_s^2/|G|^2$ of $z_{\Lambda,s}$ over two edges for the eight sectors, labelled by a conjugacy class, given by one of its elements ($e$, $(12)$ or $(123)$), and a representation of the centraliser of that element \cite{QD}. The values add up to one and none is smaller than $1/36$, whatever the size of the region.}
+\label{fig:s3}
+\end{figure}

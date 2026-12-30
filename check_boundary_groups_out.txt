@@ -1,0 +1,24 @@
+colour code  side  2:   24 qubits, centre of order 16, two qubits meet all: True
+colour code  side  3:   54 qubits, centre of order 16, two qubits meet all: True
+colour code  side  4:   96 qubits, centre of order 16, two qubits meet all: True
+colour code  side  5:  150 qubits, centre of order 16, two qubits meet all: True
+colour code  side  6:  216 qubits, centre of order 16, two qubits meet all: True
+colour code  side  8:  384 qubits, centre of order 16, two qubits meet all: True
+colour code  side 11:  726 qubits, centre of order 16, two qubits meet all: True
+colour code  side 14: 1176 qubits, centre of order 16, two qubits meet all: True
+toric code   n =  1:   12 qubits, centre of order 4, two qubits meet all: True
+toric code   n =  2:   40 qubits, centre of order 4, two qubits meet all: True
+toric code   n =  3:   84 qubits, centre of order 4, two qubits meet all: True
+toric code   n =  5:  220 qubits, centre of order 4, two qubits meet all: True
+toric code   n =  8:  544 qubits, centre of order 4, two qubits meet all: True
+toric code   n = 13: 1404 qubits, centre of order 4, two qubits meet all: True
+dressed toric k =  2:   40 qubits, centre of order 2^6 (at least 2^4)
+dressed toric k =  4:  144 qubits, centre of order 2^10 (at least 2^8)
+dressed toric k =  6:  312 qubits, centre of order 2^14 (at least 2^12)
+dressed toric k =  8:  544 qubits, centre of order 2^18 (at least 2^16)
+dressed toric k = 10:  840 qubits, centre of order 2^22 (at least 2^20)
+X-cube       L =  2:   54 qubits, centre of order 2^12
+X-cube       L =  3:  144 qubits, centre of order 2^36
+X-cube       L =  4:  300 qubits, centre of order 2^72
+X-cube       L =  5:  540 qubits, centre of order 2^120
+X-cube       L =  6:  882 qubits, centre of order 2^180

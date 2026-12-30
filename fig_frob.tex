@@ -1,0 +1,23 @@
+% written by make_figures2.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.42]
+\draw[gray!30] (-2,-2) grid (12,12);
+\draw[thick,dashed] (-1.5,-1.5) rectangle (3.5,3.5);
+\fill[blue!70] (0,0) circle (6pt);
+\fill[blue!70] (1,0) circle (6pt);
+\fill[blue!70] (1,1) circle (6pt);
+\fill[red!80!black] (8,0) circle (6pt);
+\fill[red!80!black] (0,8) circle (6pt);
+\fill[red!80!black] (9,0) circle (6pt);
+\fill[red!80!black] (1,8) circle (6pt);
+\fill[red!80!black] (9,1) circle (6pt);
+\fill[red!80!black] (1,9) circle (6pt);
+\node[above,fill=white,inner sep=1pt] at (-0.5,3.6) {$B$};
+\node[right,fill=white,inner sep=1pt] at (1.5,0.5) {$a$};
+\node[above,fill=white,inner sep=1pt] at (8.5,1.3) {$t_1^{8}a$};
+\node[right,fill=white,inner sep=1pt] at (1.5,8.5) {$t_2^{8}a$};
+\end{tikzpicture}
+\caption{The last step of the proof of Lemma~\ref{lem:away}, shown for $p=2$ and $h=1+t_1+t_2$: $h^{8}=1+t_1^{8}+t_2^{8}$, so $h^{8}a$ is $a$ together with two translates of $a$ at distance $8$, which do not meet $B$.}
+\label{fig:frob}
+\end{figure}

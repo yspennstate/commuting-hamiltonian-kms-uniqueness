@@ -1,0 +1,28 @@
+% written by make_figures.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+\draw[gray!55] (0,0) grid (7,2);
+\draw[very thick] (6,-0.4)--(6,2.4);
+\node[font=\small] at (5.0,2.6) {inside};
+\node[font=\small] at (7.0,2.6) {outside};
+\node[font=\small] at (0.5,0.5) {$p_1$};
+\node[font=\small] at (2.5,0.5) {$p_1$};
+\node[font=\small] at (4.5,0.5) {$p_1$};
+\node[font=\small] at (6.5,0.5) {$p_1$};
+\node[font=\small] at (1.5,0.5) {$p_2$};
+\node[font=\small] at (3.5,0.5) {$p_2$};
+\node[font=\small] at (5.5,0.5) {$p_2$};
+\node[font=\small] at (0.5,1.5) {$p_1$};
+\node[font=\small] at (2.5,1.5) {$p_1$};
+\node[font=\small] at (4.5,1.5) {$p_1$};
+\node[font=\small] at (6.5,1.5) {$p_1$};
+\node[font=\small] at (1.5,1.5) {$p_2$};
+\node[font=\small] at (3.5,1.5) {$p_2$};
+\node[font=\small] at (5.5,1.5) {$p_2$};
+\draw[red!80!black,line width=1.8pt,rounded corners=2pt] (4.08,0.08) rectangle (6.92,0.92);
+\draw[blue,line width=1.8pt] (4,0) rectangle (6,1);
+\end{tikzpicture}
+\caption{Grouped plaquettes. Along every row the plaquettes are paired, and the second generator $B_{p_2}$ of each pair is replaced by $B_{p_1}B_{p_2}B_{p_3}$ (red), where $p_3$ is the first plaquette of the next pair. At the right side of the square the plaquette $p_3$ lies outside, and both the new generator and $B_{p_3}$ cross the boundary. So $G_\Lambda$ contains the cuts of both, whose product is $B_{p_1}B_{p_2}$ (blue) for the last pair of the row: one central element for every row.}
+\label{fig:grouped}
+\end{figure}

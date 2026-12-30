@@ -1,0 +1,24 @@
+% written by make_figures.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=0.82\textwidth,height=0.55\textwidth,
+xlabel={side of the region},ylabel={$\log_2|Z_\Lambda|$},ymin=1,legend style={at={(0.5,-0.2)},anchor=north},
+legend columns=3,legend cell align=left]
+\addplot[blue,mark=*] coordinates {(2,2)(4,2)(6,2)(8,2)(10,2)(12,2)};
+\addlegendentry{toric code, $D=2$}
+\addplot[red!80!black,mark=square*] coordinates {(4,4)(6,4)(8,4)(10,4)(12,4)};
+\addlegendentry{colour code}
+\addplot[orange!90!black,mark=triangle*] coordinates {(4,6)(8,10)(12,14)};
+\addlegendentry{grouped plaquettes}
+\addplot[green!50!black,mark=diamond*] coordinates {(2,24)(3,54)(4,96)(5,150)(6,216)(7,294)(8,384)};
+\addlegendentry{toric code, $D=3$}
+\addplot[violet,mark=pentagon*] coordinates {(2,2)(3,12)(4,24)(5,36)(6,48)(7,60)(8,72)(9,84)};
+\addlegendentry{Haah's cubic code}
+\addplot[brown,mark=otimes*] coordinates {(2,12)(3,36)(4,72)(5,120)(6,180)(7,252)};
+\addlegendentry{X-cube}
+\end{semilogyaxis}
+\end{tikzpicture}
+\caption{The size of the boundary group, computed over $\F_2$ from the truncated boundary terms (\texttt{make\_figures.py}). The horizontal axis is the side of the square or cube, and for the colour code the width $2k$ of the hexagon of side $k$. The centres of the toric code in the plane and of the colour code stay bounded, so Theorem~\ref{thm:weyl} applies. The other four grow, and Theorem~\ref{thm:free} treats three of them: Haah's cubic code, the X-cube model and the grouped plaquettes of Section~\ref{sec:fail}. The toric code in three dimensions is not covered (Section~\ref{sec:open}).}
+\label{fig:growth}
+\end{figure}

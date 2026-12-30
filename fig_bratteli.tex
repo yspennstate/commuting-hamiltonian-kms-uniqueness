@@ -1,0 +1,55 @@
+% written by make_figures.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=3.6cm,y=1.15cm]
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n00) at (0,3) {$++$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n01) at (0,2) {$+-$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n02) at (0,1) {$-+$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n03) at (0,0) {$--$};
+\node at (0,4) {$S_{1}$, $k=1$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n10) at (1,3) {$++$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n11) at (1,2) {$+-$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n12) at (1,1) {$-+$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n13) at (1,0) {$--$};
+\node at (1,4) {$S_{2}$, $k=3$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n20) at (2,3) {$++$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n21) at (2,2) {$+-$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n22) at (2,1) {$-+$};
+\node[circle,draw,inner sep=1.2pt,minimum size=8mm] (n23) at (2,0) {$--$};
+\node at (2,4) {$S_{3}$, $k=5$};
+\draw[blue!70!black,line width=3.64pt,opacity=0.94] (n10.west) -- (n00.east);
+\draw[blue!70!black,line width=0.33pt,opacity=0.21] (n10.west) -- (n01.east);
+\draw[blue!70!black,line width=0.23pt,opacity=0.19] (n10.west) -- (n02.east);
+\draw[blue!70!black,line width=0.20pt,opacity=0.18] (n10.west) -- (n03.east);
+\draw[blue!70!black,line width=3.34pt,opacity=0.88] (n11.west) -- (n00.east);
+\draw[blue!70!black,line width=0.64pt,opacity=0.28] (n11.west) -- (n01.east);
+\draw[blue!70!black,line width=0.22pt,opacity=0.19] (n11.west) -- (n02.east);
+\draw[blue!70!black,line width=0.20pt,opacity=0.18] (n11.west) -- (n03.east);
+\draw[blue!70!black,line width=3.52pt,opacity=0.92] (n12.west) -- (n00.east);
+\draw[blue!70!black,line width=0.33pt,opacity=0.21] (n12.west) -- (n01.east);
+\draw[blue!70!black,line width=0.35pt,opacity=0.21] (n12.west) -- (n02.east);
+\draw[blue!70!black,line width=0.21pt,opacity=0.18] (n12.west) -- (n03.east);
+\draw[blue!70!black,line width=3.23pt,opacity=0.85] (n13.west) -- (n00.east);
+\draw[blue!70!black,line width=0.62pt,opacity=0.27] (n13.west) -- (n01.east);
+\draw[blue!70!black,line width=0.33pt,opacity=0.21] (n13.west) -- (n02.east);
+\draw[blue!70!black,line width=0.22pt,opacity=0.18] (n13.west) -- (n03.east);
+\draw[blue!70!black,line width=2.03pt,opacity=0.59] (n20.west) -- (n10.east);
+\draw[blue!70!black,line width=1.07pt,opacity=0.37] (n20.west) -- (n11.east);
+\draw[blue!70!black,line width=0.81pt,opacity=0.31] (n20.west) -- (n12.east);
+\draw[blue!70!black,line width=0.49pt,opacity=0.24] (n20.west) -- (n13.east);
+\draw[blue!70!black,line width=1.79pt,opacity=0.53] (n21.west) -- (n10.east);
+\draw[blue!70!black,line width=1.31pt,opacity=0.43] (n21.west) -- (n11.east);
+\draw[blue!70!black,line width=0.73pt,opacity=0.30] (n21.west) -- (n12.east);
+\draw[blue!70!black,line width=0.57pt,opacity=0.26] (n21.west) -- (n13.east);
+\draw[blue!70!black,line width=1.77pt,opacity=0.53] (n22.west) -- (n10.east);
+\draw[blue!70!black,line width=0.95pt,opacity=0.35] (n22.west) -- (n11.east);
+\draw[blue!70!black,line width=1.07pt,opacity=0.37] (n22.west) -- (n12.east);
+\draw[blue!70!black,line width=0.61pt,opacity=0.27] (n22.west) -- (n13.east);
+\draw[blue!70!black,line width=1.56pt,opacity=0.48] (n23.west) -- (n10.east);
+\draw[blue!70!black,line width=1.15pt,opacity=0.39] (n23.west) -- (n11.east);
+\draw[blue!70!black,line width=0.96pt,opacity=0.35] (n23.west) -- (n12.east);
+\draw[blue!70!black,line width=0.73pt,opacity=0.30] (n23.west) -- (n13.east);
+\end{tikzpicture}
+\caption{The sectors of the $\Z_2$ toric code, $H=-\sum_vA_v-\sum_pB_p$, at $\beta=2$ for the squares $[-k,k]^2$ with $k=1,3,5$. A node is a sector $(\eps,\eta)$: the products of $A_v$ and of $B_p$ inside the square. A line from a node of $S_{n+1}$ to a node of $S_n$ has width growing with the transition probability $t_n(s',s)$ of \eqref{eq:compat}, computed from the closed formula \eqref{eq:toricT}. In the two steps shown the four rows of $t_n$ differ from each other by at most $0.115$ and $0.131$ in total variation: a node of $S_n$ receives nearly the same weight from each of the four nodes to its right, which is why \eqref{eq:compat} has one solution.}
+\label{fig:bratteli}
+\end{figure}

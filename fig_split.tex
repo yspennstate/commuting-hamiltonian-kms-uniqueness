@@ -1,0 +1,24 @@
+% written by make_figures2.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.62]
+\fill[red!25] (6,2) rectangle (7,3);
+\fill[red!25] (6,3) rectangle (7,4);
+\fill[red!25] (6,4) rectangle (7,5);
+\fill[red!25] (7,2) rectangle (8,3);
+\fill[red!25] (7,3) rectangle (8,4);
+\fill[red!25] (7,4) rectangle (8,5);
+\draw[gray!55] (0,0) grid (10,7);
+\draw[thick] (0,0) rectangle (10,7);
+\draw[thick,blue!70] (2,1) rectangle (8,6);
+\fill[red!80!black] (7,3) circle (3.2pt);
+\fill[red!80!black] (7,4) circle (3.2pt);
+\node[left] at (0,6.5) {$\Lambda_{n+1}$};
+\node[left] at (0,5.4) {$\Lambda_n$};
+\draw[blue!70] (0,5.4)--(2,5.4);
+\node[right] at (10,3.5) {$R_n$};
+\draw[red!80!black] (7,3.5)--(10,3.5);
+\end{tikzpicture}
+\caption{The splitting of $H_{n+1}$ in the proof of Lemma~\ref{lem:doeblin}, for terms on the squares of a grid. $H''$ consists of the terms which meet $R_n$ (shaded), at most $M$ of them, and $H'$ of all others, which commute with every unitary operator on $R_n$.}
+\label{fig:split}
+\end{figure}

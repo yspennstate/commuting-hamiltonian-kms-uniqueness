@@ -1,0 +1,23 @@
+% written by make_figures2.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.85]
+\fill[blue!10] (-1,-0.7) rectangle (1,0.7);
+\draw[blue!70,thick] (-1,-0.7) rectangle (1,0.7);
+\draw[thick,dashed] (-3,-2) rectangle (3,2);
+\fill[blue!70] (-0.50,0.20) circle (2.6pt);
+\fill[blue!70] (0.10,-0.30) circle (2.6pt);
+\fill[blue!70] (0.55,0.25) circle (2.6pt);
+\draw[red!80!black,line width=1.3pt] (-4.43,1.37)--(-4.17,1.63) (-4.43,1.63)--(-4.17,1.37);
+\draw[red!80!black,line width=1.3pt] (-4.03,-2.03)--(-3.77,-1.77) (-4.03,-1.77)--(-3.77,-2.03);
+\draw[red!80!black,line width=1.3pt] (1.47,2.57)--(1.73,2.83) (1.47,2.83)--(1.73,2.57);
+\draw[red!80!black,line width=1.3pt] (4.07,0.47)--(4.33,0.73) (4.07,0.73)--(4.33,0.47);
+\draw[red!80!black,line width=1.3pt] (3.57,-2.53)--(3.83,-2.27) (3.57,-2.27)--(3.83,-2.53);
+\node[below] at (0,-0.75) {$B$, exponents $a$};
+\node[above] at (-2.45,1.95) {$B_n$};
+\node at (0,1.35) {exponents $0$};
+\node[right,red!80!black] at (4.4,0.6) {$g_n$};
+\end{tikzpicture}
+\caption{The Weyl operator $F$ in the proof of Theorem~\ref{thm:free}. Its exponents are $a$ on $B$, vanish on the rest of $B_n$, and are nonzero at no more than $l=k|B|$ points outside $B_n$ (crosses). As $B_n$ grows these points move away and decouple from $u$, while $|\Delta_{g_n}|\le Jl$.}
+\label{fig:flip}
+\end{figure}

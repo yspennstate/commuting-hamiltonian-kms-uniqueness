@@ -1,0 +1,20 @@
+% written by make_figures.py
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+\draw[gray!55] (-0.6,-0.6) grid (5.6,5.6);
+\draw[very thick] (1,1) rectangle (4,4);
+\draw[blue,line width=2.4pt] (2,3)--(3,3) (3,3)--(4,3) (3,2)--(3,3) (3,3)--(3,4);
+\fill[blue] (3,3) circle (2.4pt);
+\draw[red!80!black,line width=2.4pt] (1,1)--(2,1) (1,1)--(1,2);
+\draw[red!80!black,line width=2.4pt,dashed] (0,1)--(1,1) (1,0)--(1,1);
+\fill[red!80!black] (1,1) circle (2.4pt);
+\fill[green!30] (4,2) rectangle (5,3);
+\draw[green!45!black,line width=2.4pt] (4,2)--(4,3);
+\node[font=\small] at (2.5,4.45) {$\Lambda$};
+\node[font=\small,blue] at (3.0,1.65) {inside};
+\node[font=\small,red!80!black,align=left] at (0.0,0.2) {crossing};
+\end{tikzpicture}
+\caption{The objects of Section~\ref{sec:sectors} for the toric code, $\Lambda$ being the set of edges of the square. A vertex term inside $\Lambda$ (blue) is part of $H_\Lambda$. A term which crosses the boundary (red) sees only the edges in $\Lambda$ (solid); a crossing plaquette (green) sees one edge. These truncations generate the algebra $\B_\Lambda$. Everything in $\Cc_\Lambda$, its commutant, commutes with the terms outside, which is why the dynamics of $\Cc_\Lambda$ is that of $H_\Lambda$, and the minimal central projections of $\Cc_\Lambda$ are the sectors.}
+\label{fig:regions}
+\end{figure}
